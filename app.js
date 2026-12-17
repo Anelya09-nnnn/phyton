@@ -1,6 +1,6 @@
 // Paste your values. Use the anon (public) key only.
-const SUPABASE_URL = "PASTE_PROJECT_URL";
-const SUPABASE_KEY = "PASTE_ANON_KEY";
+const SUPABASE_URL = "https://kgptdswsflddhjjmdtnh.supabase.co";
+const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtncHRkc3dzZmxkZGhqam1kdG5oIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NzcyODEsImV4cCI6MjExMzA1MzI4MX0.3d9hPwpHHXdbqM0lau1OxjSPe5qGCdSX2lKwhhqw27Y";
 
 const $ = (id) => document.getElementById(id);
 const memo = createMemo();
