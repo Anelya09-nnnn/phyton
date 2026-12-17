@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recursion Lab</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;800&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Recursion Lab</h1><p>Watch a function call itself, then compare it with a cached version.</p></header>
+<main>
+  <form id="form">
+    <label for="fn">Function</label>
+    <select id="fn"><option value="sumDigits">Sum of digits</option><option value="power">Power</option></select>
+    <label for="a" id="aLabel">Number</label>
+    <input id="a" inputmode="numeric" autocomplete="off">
+    <div id="bBox" hidden><label for="b">Exponent</label><input id="b" inputmode="numeric" autocomplete="off"></div>
+    <button>Run</button>
+    <p id="message" role="status">Enter a number and press Run.</p>
+  </form>
+  <section id="output" hidden>
+    <h2 id="result"></h2>
+    <table>
+      <thead><tr><th>Version</th><th>Calls</th><th>Max depth</th><th>Time, ms</th></tr></thead>
+      <tbody id="compare"></tbody>
+    </table>
+    <h2>Call trace (plain)</h2>
+    <pre id="trace"></pre>
+  </section>
+  <section>
+    <h2>History</h2>
+    <p id="historyState">Loading…</p>
+    <ul id="history"></ul>
+  </section>
+</main>
+<footer>Recursion Lab by Anelya Zhaparova</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

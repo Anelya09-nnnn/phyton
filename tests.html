@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8"><title>Tests</title>
+<h1>Self-tests</h1><ul id="out"></ul>
+<script src="logic.js"></script>
+<script>
+function test(name, ok) {
+  const li = document.createElement("li");
+  li.textContent = (ok ? "PASS: " : "FAIL: ") + name;
+  document.getElementById("out").append(li);
+}
+test("sum of digits of 12345 is 15", run("sumDigits", [12345]).result === 15);
+test("2 to the power 10 is 1024", run("power", [2, 10]).result === 1024);
+const r = run("sumDigits", [12345]);
+test("5 calls and depth 5", r.calls === 5 && r.maxDepth === 5);
+const memo = createMemo();
+memo("power", [2, 10]);
+test("second memo run takes 1 call", memo("power", [2, 10]).calls === 1);
+test("too big input gives a message", Boolean(validate("power", "2", "5000").error));
+</script>

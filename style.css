@@ -1,0 +1,17 @@
+:root { --cream:#fbf3df; --red:#9e1b1b; --gold:#c8952b; --ink:#33180f; --paper:#fffaf0; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--cream); color:var(--ink); font:17px/1.5 "Alegreya Sans",sans-serif; }
+header { background:var(--red); color:var(--cream); padding:28px 16px; text-align:center; border-bottom:10px double var(--gold); }
+h1,h2 { font-family:Alegreya,serif; margin:0 0 8px; overflow-wrap:anywhere; }
+h1 { font-size:2.4rem; } header p { margin:0; }
+main { max-width:720px; margin:auto; padding:16px; }
+form,section { background:var(--paper); border:2px solid var(--gold); border-radius:6px; padding:16px; margin-bottom:16px; }
+label { display:block; font-weight:700; margin-top:8px; }
+input,select,button { width:100%; font:inherit; padding:10px; border:1px solid var(--gold); border-radius:4px; }
+button { margin-top:16px; background:var(--red); color:var(--cream); font-weight:700; cursor:pointer; }
+:focus-visible { outline:3px solid var(--ink); }
+.error { color:var(--red); font-weight:700; } .success { color:#2f6b2f; font-weight:700; }
+table { width:100%; border-collapse:collapse; margin-bottom:16px; }
+th,td { border-bottom:1px solid var(--gold); padding:6px 4px; text-align:left; }
+pre { max-height:300px; overflow:auto; background:var(--cream); padding:8px; }
+footer { text-align:center; padding:16px; }
